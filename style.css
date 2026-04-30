@@ -1,0 +1,110 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background:#f4f4f4;
+padding:20px;
+}
+
+.contenedor{
+display:grid;
+gap:15px;
+grid-template-areas:
+"header header"
+"nav nav"
+"main aside"
+"footer footer";
+grid-template-columns:2fr 1fr;
+grid-template-rows: auto auto 1fr auto;
+justify-items:  stretch;
+align-items: stretch;
+min-height:  100vh;
+}
+
+.header{
+grid-area:header;
+background: gainsboro;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.nav{
+    grid-area: nav;
+    background:plum;
+    padding:15px;
+    display: flex;
+    gap:15px;
+    justify-content: center;
+}
+
+.nav a{
+    color: white;
+    text-decoration:none;
+}
+
+.main{
+    grid-area: main;
+    background: whitesmoke;
+    padding:20px;
+}
+
+.aside{
+    grid-area:aside;
+    background: whitesmoke;
+    padding: 20px;
+}
+
+.footer{
+grid-area:footer;
+background:plum;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.tarjetas{
+margin-top:20px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding: 20px;
+justify-items: center;
+align-items: center;
+}
+
+.card{
+background:plum;
+padding:25px;
+text-align:center;
+font-weight:bold;
+width: 100%;
+}
+
+@media(max-width:768px){
+.contenedor{
+grid-template-areas:
+"header"
+"nav"
+"main"
+"aside"
+"footer";
+grid-template-columns:1fr;
+grid-template-rows: auto;
+}
+
+.tarjetas{
+grid-template-columns:1fr;
+}
+
+.nav{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+
